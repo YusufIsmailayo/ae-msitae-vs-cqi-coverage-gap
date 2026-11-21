@@ -4,3 +4,20 @@ __pycache__/
 *.pyc
 outreach/
 data/bronze/ae/AE2526_ECDS_National_Data_Tables.xlsx
+
+# --- Never commit: secrets, working notes, drafts, private folders ---
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+token*.json
+.streamlit/secrets.toml
+HANDOFF*.md
+*handoff*
+social/
+Claude outputs/
+writing/
+drafts/
+article/
+_local/
